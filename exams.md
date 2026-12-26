@@ -11,13 +11,13 @@
 | 중간 · 10월 23일 | [1강](#exam-1) · [2강](#exam-2) · [3강](#exam-3) · [4강](#exam-4) | [문제](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf) · [풀이](https://cme295.stanford.edu/exams/fall26-cme295-midterm-solutions.pdf) |
 | 기말 · 12월 9일 | [5강](#exam-5) · [6강](#exam-6) · [7강](#exam-7) · [8강](#exam-8) | [문제](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf) · [풀이](https://cme295.stanford.edu/exams/fall26-cme295-final-solutions.pdf) |
 
-9강은 기말의 별도 출제 영역에 들어 있지 않다. [9강 확인 문제](lessons/09-vision.md)로 마무리하자.
+9강은 기말의 별도 출제 영역에 들어 있지 않다. [9강 확인 문제](lessons/09-vision.md#review)로 마무리하자.
 
 <a id="exam-1"></a>
 
 ## 중간 I　표현과 어텐션
 
-[문제 1–4쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=1) · [1강 개념 노트](lessons/01-attention.md) · [1강 해설](talks/01.md)
+[문제 1–4쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=1) · [1강 강의 노트](lessons/01-attention.md) · [확인 문제](lessons/01-attention.md#review)
 
 <details>
 <summary>01　객관식 · 토크나이저가 같은 정보를 두 배의 토큰으로 표현하면?</summary>
@@ -115,7 +115,7 @@
 
 ## 중간 II　구조와 생성
 
-[문제 5–8쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=5) · [2강 개념 노트](lessons/02-sampling.md) · [2강 해설](talks/02.md)
+[문제 5–8쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=5) · [2강 강의 노트](lessons/02-sampling.md) · [확인 문제](lessons/02-sampling.md#review)
 
 <details>
 <summary>01　객관식 · 오른쪽에 뜻을 푸는 단서가 있다면?</summary>
@@ -213,7 +213,7 @@
 
 ## 중간 III　학습과 선호
 
-[문제 9–12쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=9) · [3강 개념 노트](lessons/03-lora.md) · [3강 해설](talks/03.md)
+[문제 9–12쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=9) · [3강 강의 노트](lessons/03-lora.md) · [확인 문제](lessons/03-lora.md#review)
 
 <details>
 <summary>01　객관식 · 자연스러운 글과 지시 수행</summary>
@@ -311,7 +311,7 @@ A는 2×512, B는 1024×2라 둘을 합쳐 3,072개만 갱신한다. 랭크 증�
 
 ## 중간 IV　정책과 보상
 
-[문제 13–16쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=13) · [4강 개념 노트](lessons/04-policy.md) · [4강 해설](talks/04.md)
+[문제 13–16쪽](https://cme295.stanford.edu/exams/fall26-cme295-midterm.pdf#page=13) · [4강 강의 노트](lessons/04-policy.md) · [확인 문제](lessons/04-policy.md#review)
 
 <details>
 <summary>01　객관식 · 불연속 검사기로 학습할 수 있나?</summary>
@@ -409,7 +409,7 @@ A는 2×512, B는 1024×2라 둘을 합쳐 3,072개만 갱신한다. 랭크 증�
 
 ## 기말 I　메모리와 추론
 
-[문제 1–4쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=1) · [5강 개념 노트](lessons/05-inference.md) · [5강 해설](talks/05.md)
+[문제 1–4쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=1) · [5강 강의 노트](lessons/05-inference.md) · [확인 문제](lessons/05-inference.md#review)
 
 <details>
 <summary>01　객관식 · FlashAttention이 재계산을 감수하는 이유</summary>
@@ -507,7 +507,7 @@ A는 2×512, B는 1024×2라 둘을 합쳐 3,072개만 갱신한다. 랭크 증�
 
 ## 기말 II　검색과 행동
 
-[문제 5–8쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=5) · [6강 개념 노트](lessons/06-retrieval.md) · [6강 해설](talks/06.md)
+[문제 5–8쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=5) · [6강 강의 노트](lessons/06-retrieval.md) · [확인 문제](lessons/06-retrieval.md#review)
 
 <details>
 <summary>01　객관식 · 온도계와 난방기</summary>
@@ -605,7 +605,7 @@ A는 2×512, B는 1024×2라 둘을 합쳐 3,072개만 갱신한다. 랭크 증�
 
 ## 기말 III　평가와 검증
 
-[문제 9–12쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=9) · [7강 개념 노트](lessons/07-evaluation.md) · [7강 해설](talks/07.md)
+[문제 9–12쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=9) · [7강 강의 노트](lessons/07-evaluation.md) · [확인 문제](lessons/07-evaluation.md#review)
 
 <details>
 <summary>01　객관식 · 단어가 거의 다 일치하는 오답</summary>
@@ -703,7 +703,7 @@ A는 2×512, B는 1024×2라 둘을 합쳐 3,072개만 갱신한다. 랭크 증�
 
 ## 기말 IV　확산과 병렬 생성
 
-[문제 13–16쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=13) · [8강 개념 노트](lessons/08-diffusion.md) · [8강 해설](talks/08.md)
+[문제 13–16쪽](https://cme295.stanford.edu/exams/fall26-cme295-final.pdf#page=13) · [8강 강의 노트](lessons/08-diffusion.md) · [확인 문제](lessons/08-diffusion.md#review)
 
 <details>
 <summary>01　객관식 · 여러 단계를 한 단계로 증류</summary>

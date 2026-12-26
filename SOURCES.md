@@ -21,15 +21,15 @@
 | 8 | 2026.11.20 | [Diffusion LLMs](https://www.youtube.com/watch?v=rkByitBwAQo) | 1:48:07 | [154쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture8.pdf) | [rkByitBwAQo](https://github.com/barcuchj/forgecrawl-open-datasets-mcp/blob/85158bc376c6461f642a2916818e4510eb9223fd/datasets/youtube-ai-dev-rag-corpus-2026-12.jsonl) |
 | 9 | 2026.12.04 | [Trending topics](https://www.youtube.com/watch?v=gx4J9WvG1cY) | 1:45:13 | [163쪽](https://cme295.stanford.edu/slides/fall26-cme295-lecture9.pdf) | [gx4J9WvG1cY](https://github.com/gbhambha1/aitrending/blob/357e917ea078cd5632e79a7fcc0cf506f08e6149/transcripts/stanfordonline/2026-12-11_Stanford%20CME295%20Transformers%20%20LLMs%20%20Autumn%202026%20%20Lecture%209%20-%20Trending%20Topics_gx4J9WvG1cY.txt) |
 
-## 강의 해설을 읽을 때
+## 본문의 강의 시각과 쪽수
 
 YouTube 플레이어에서 음성을 직접 재생해 대조할 수 없어, 같은 영상 ID의 공개 영문 자막·발화 기록을 읽고 공식 슬라이드와 대조했다. 영문 기록은 제3자 보관본이며 자동 인식 과정에서 기호나 고유명사가 틀릴 수 있다. 표의 마지막 열은 해당 기록의 소스로 연결된다.
 
 - **1–7강**은 Romanrose/llm_learn에 보관된 자동 자막의 문단 시작 시각을 초 단위로 연결했다. 질문이 몇 문장 뒤에 나올 수도 있다.
 - **8강**은 barcuchj의 [공개 기록 모음](https://github.com/barcuchj/forgecrawl-open-datasets-mcp/blob/85158bc376c6461f642a2916818e4510eb9223fd/datasets/youtube-ai-dev-rag-corpus-2026-12.jsonl)에서 `rkByitBwAQo` 항목을 확인했다. 큰 파일은 GitHub 미리보기가 제한될 수 있다. [별도 구간 색인](https://github.com/jjuuansee/stanford-ia/blob/77244af616af0302fb846da7e491487626cebfb6/data/segmentos/rkByitBwAQo.json)의 주제 시작 시각을 사용해 ‘약’으로 표시했다.
-- **9강**은 [gbhambha1의 영문 기록](https://github.com/gbhambha1/aitrending/blob/357e917ea078cd5632e79a7fcc0cf506f08e6149/transcripts/stanfordonline/2026-12-11_Stanford%20CME295%20Transformers%20%20LLMs%20%20Autumn%202026%20%20Lecture%209%20-%20Trending%20Topics_gx4J9WvG1cY.txt)과 공식 슬라이드를 함께 읽었다. 타임코드가 없어 강의 해설의 링크는 자료의 관련 쪽으로 연결했다. 영상 자체는 [여기](https://www.youtube.com/watch?v=gx4J9WvG1cY)에서 볼 수 있다.
+- **9강**은 [gbhambha1의 영문 기록](https://github.com/gbhambha1/aitrending/blob/357e917ea078cd5632e79a7fcc0cf506f08e6149/transcripts/stanfordonline/2026-12-11_Stanford%20CME295%20Transformers%20%20LLMs%20%20Autumn%202026%20%20Lecture%209%20-%20Trending%20Topics_gx4J9WvG1cY.txt)과 공식 슬라이드를 함께 읽었다. 타임코드가 없어 각 설명을 자료의 관련 쪽으로 연결했다. 영상 자체는 [여기](https://www.youtube.com/watch?v=gx4J9WvG1cY)에서 볼 수 있다.
 
-강의 해설은 수업의 논리, 예시, 질문과 답변을 주제별로 묶은 한국어 요약이다. 반복 설명과 수업 진행 멘트는 줄였다. 소제목의 질문은 뜻이 드러나도록 다시 썼다. 개념 노트에는 이해를 돕는 비유, 간단한 수치, 도식과 연습을 별도로 구성했다. 수식 표기는 절마다 정의를 우선한다. 기록이 서로 다르면 공식 자료를 확인하자.
+9개 강의에서 정리한 252개 설명과 질의응답을 해당 개념이 나오는 문단에 배치했다. 같은 주제의 설명을 묶어 영상 시각과 본문 순서가 다를 수 있다. **수업 질문**은 질문과 강사의 답을 한국어로 풀어 쓴 것이며, 강의 뒤의 **스스로 설명해 보기**는 따로 만든 복습 문제다. 수식 표기는 절마다 정의를 우선한다. 기록이 서로 다르면 공식 자료를 확인하자.
 
 ## 시험과 보조 자료
 
