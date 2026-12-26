@@ -8,6 +8,8 @@ Stanford Online · Autumn 2026 · Afshine Amidi & Shervine Amidi
 
 [원강의 9편](https://www.youtube.com/playlist?list=PLakGfbKCei80) 총 15시간 41분 47초를 한국어로 풀었다. **개념 노트**는 계산과 그림으로 원리를 익히는 글이고, **강의 해설**은 수업 순서대로 강사의 비유와 질의응답을 따라가는 글이다. 강의별로 두 글을 서로 연결했다.
 
+[PDF 내려받기](https://github.com/hyscodebase/cme295-study/raw/refs/heads/main/book/cme295-ko.pdf) · 94쪽 통합본을 내려받아 PDF 뷰어로 열면 목차와 각 쪽의 이동 링크를 사용할 수 있다.
+
 ## 강의 목차
 
 행렬곱, 조건부확률, 로그가 낯설다면 [준비 노트](basics.md)에서 숫자 세 개로 먼저 연습해 보자.
